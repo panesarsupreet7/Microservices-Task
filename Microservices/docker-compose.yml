@@ -4,16 +4,22 @@ services:
     build: ./user-service
     ports:
       - "3000:3000"
+    networks:
+      - app-network
 
   product-service:
     build: ./product-service
     ports:
       - "3001:3001"
+    networks:
+      - app-network
 
   order-service:
     build: ./order-service
     ports:
       - "3002:3002"
+    networks:
+      - app-network
 
   gateway-service:
     build: ./gateway-service
@@ -23,3 +29,9 @@ services:
       - user-service
       - product-service
       - order-service
+    networks:
+      - app-network
+
+networks:
+  app-network:
+    driver: bridge
