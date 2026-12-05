@@ -356,7 +356,7 @@ The application was tested using port forwarding and API requests to verify serv
 
 ### Screenshot – Service Testing
 
-![Service Testing](./screenshots/11-service-test.png)
+![Service Testing](./screenshots/11-service-testing.png)
 
 ## 14. Troubleshooting
 
