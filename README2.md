@@ -348,7 +348,7 @@ kubectl logs deployment/order-service
 
 ### Screenshot – Application Logs
 
-![Application Logs](./screenshots/logs.png)
+![Application Logs](./screenshots/10-logs.png)
 
 ## 13. Service Testing Evidence
 
@@ -356,7 +356,7 @@ The application was tested using port forwarding and API requests to verify serv
 
 ### Screenshot – Service Testing
 
-![Service Testing](./screenshots/service-test.png)
+![Service Testing](./screenshots/11-service-test.png)
 
 ## 14. Troubleshooting
 
